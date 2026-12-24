@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rebat"
+version = "1.0.0"
+description = "ReBaT: Reliability- and Basal-Aware Transfer of transcriptional perturbation responses across unseen cellular contexts"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Ziang Ma", email = "maziang@pku.edu.cn"},
+    {name = "Kunpeng Liu", email = "liukunpeng@pkuih.edu.cn"},
+]
+keywords = [
+    "bioinformatics",
+    "single-cell",
+    "perturb-seq",
+    "transcriptional-perturbation",
+    "empirical-bayes",
+    "random-matrix-theory",
+    "context-transfer",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "scipy>=1.11"]
+
+[project.scripts]
+rebat-predict = "rebat.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/MarkMaMed/rebat"
+Repository = "https://github.com/MarkMaMed/rebat"

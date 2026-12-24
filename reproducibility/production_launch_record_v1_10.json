@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.10",
+  "paired_seed": 20261224,
+  "production_n_boot": 10000,
+  "canonical_study_lock_path": "/data1/maziang/bioinfo_autoresearch/trusted_runner/.production_study_unlock_v1_10.lock",
+  "evaluator_sha256": "359fa226f2406b2926c897bdce45a2e99271481dece51a922284aecb01490115",
+  "production_manifest_sha256": "cbf2d8eaa61b1ad65c023a9faf1e2ae9e87ba5c0df785e15754cf78943b04794",
+  "rebat_train_sha256": "028707b88abf23722f4993de16865c164f686918a71b124e2b42eb3088484dfb",
+  "registry_sha256": "94a89c03724bd53cb6dd532c2c71ceb17b0e54fcb85265b88d7bbb278f7f2be6",
+  "sap_path": "/data1/maziang/bioinfo_autoresearch/trusted_runner/SAP_v1.10.md",
+  "sap_sha256": "06ee1f9f23cf4b89ff721f654728c53a3d53ea62dfe9b2b08c380e5a4da1b065"
+}

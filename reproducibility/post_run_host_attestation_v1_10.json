@@ -1,0 +1,31 @@
+{
+  "captured_utc": "2026-12-24T00:06:42Z",
+  "host": "zp-nc547",
+  "kernel": "6.8.0-139-generic",
+  "canonical_lock": {
+    "path": "/data1/maziang/bioinfo_autoresearch/trusted_runner/.production_study_unlock_v1_10.lock",
+    "exists": true,
+    "mode_oct": "0o444",
+    "size_bytes": 210,
+    "mtime_utc": "2026-12-23T23:16:41Z",
+    "contents": "PRODUCTION_UNLOCK_UTC=2026-12-23T23:16:41Z\nMANIFEST_SHA256=cbf2d8eaa61b1ad65c023a9faf1e2ae9e87ba5c0df785e15754cf78943b04794\nLAUNCH_RECORD_SHA256=05949e8124e47825aa1ea3624580097258f7dad0399aa3f27dfd1eebb03987a1\n"
+  },
+  "remote_output_sha256": {
+    "locked_evaluation_report_v1_10.json": "cb16f0d20058e827546d09b876503af1f9923298a1548fb30604fc740b0f2671",
+    "prediction_commit_manifest.json": "f941d7649c03a072d459bd58999151da5e24ef197f5110ea45dc71d35c34271b"
+  },
+  "committed_prediction_npy_rehash": {
+    "verified": 780,
+    "total": 780,
+    "all_match": true
+  },
+  "sealed_archive_rehash_post_unlock": {
+    "verified": 96,
+    "total": 96,
+    "all_match": true
+  },
+  "locked_results_dirs": [
+    "/data1/maziang/bioinfo_autoresearch/locked_results_v1_10"
+  ],
+  "console_wrapper_note": "Single-shot execution ran evaluate_locked.py --mode production once (2026-12-23T23:16:41Z to 23:35:34Z). The Windows PowerShell SSH wrapper prepended a UTF-8 BOM to line 1 ('set -euo pipefail' -> command not found), which did not affect execution of the SHA-256 guard or evaluate_locked.py (exit 0, complete JSON report written). The final 'scp' of production_run_v1_10.log failed only because bash split the multi-line continuation before 'tee'; the complete stdout transcript was captured by the harness and archived at D:\\bioinformatics_autoresearch\\results\\production_run_v1_10.log."
+}
