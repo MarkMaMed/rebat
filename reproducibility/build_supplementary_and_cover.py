@@ -403,13 +403,12 @@ def build_cover_letter() -> str:
     return r"""\documentclass[10pt,a4paper]{article}
 \usepackage[margin=18.5mm]{geometry}
 \usepackage{microtype}
-\usepackage{parskip}
 \usepackage{xcolor}
 \usepackage[hidelinks]{hyperref}
 
 \pagestyle{empty}
-\setlength{\parskip}{5.5pt}
-\setlength{\parindent}{0pt}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{4.5pt}
 
 \begin{document}
 
@@ -424,12 +423,12 @@ Email: \href{mailto:liukunpeng@pkuih.edu.cn}{liukunpeng@pkuih.edu.cn}\\
 {\color{black!35}\hrule height 0.5pt}
 \vspace{7pt}
 
-Editorial Office\\
+\noindent Editorial Office\\
 \textit{Bioinformatics} (Oxford University Press)\\
 Subject Section: Gene expression
 
-\vspace{3pt}
-Dear Editors,
+\vspace{4pt}
+\noindent Dear Editors,
 
 We are pleased to submit our Original Paper entitled \textbf{``ReBaT: Reliability- and Basal-Aware Zero-Shot Transfer of Single-Cell Transcriptional Perturbation Responses Across Unseen Cellular Contexts''} for consideration in \textit{Bioinformatics}. Predicting single-cell perturbation responses in an unseen cellular context from untreated controls alone remains a fundamental challenge. Recent benchmarks show that deep generative models often fail to surpass regularized linear baselines on mean transfer. Yet existing linear estimators still omit two physical structures of perturbation atlases: heterogeneous sampling reliability across sources and zero-bounded basal nonlinearity in $\log(1+\mathrm{CP10k})$ space.
 
@@ -445,11 +444,11 @@ We confirm that this manuscript is original, unpublished, and not under consider
 
 Thank you for your time and consideration.
 
-\vspace{5pt}
-Sincerely,
+\vspace{6pt}
+\noindent Sincerely,
 
-\vspace{8pt}
-\textbf{Kunpeng Liu, PhD} (Corresponding Author)\\
+\vspace{10pt}
+\noindent \textbf{Kunpeng Liu, PhD} (Corresponding Author)\\
 Peking University International Hospital \& Peking University Health Science Center\\
 On behalf of all authors (Ziang Ma, ORCID: 0009-0008-2629-9975; Kunpeng Liu)
 
